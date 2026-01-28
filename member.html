@@ -1,0 +1,531 @@
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProSkills Academy | Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8f9fa; color: #333; }
+        
+        /* Global Brand Colors */
+        .text-pro { color: #ff5c35 !important; }
+        .bg-pro { background-color: #ff5c35 !important; }
+        .btn-pro { background-color: #ff5c35; color: white; border: none; font-weight: 600; padding: 10px 25px; border-radius: 8px; transition: 0.3s; }
+        .btn-pro:hover { background-color: #e64a26; color: white; transform: translateY(-2px); }
+
+        /* Original Navbar & Footer Styles */
+        .navbar-brand { font-weight: 800; color: #ff5c35 !important; letter-spacing: -1px; }
+        .nav-link { font-weight: 500; color: #2d3e50 !important; cursor: pointer; }
+        footer { background-color: #111; color: #ccc; }
+        .social-icon { transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; border-color: rgba(255,255,255,0.1); width: 45px; height: 45px;}
+        .social-icon:hover { background-color: #ff5c35 !important; transform: translateY(-5px); color: white !important; }
+
+        /* Banner Specifics */
+        .banner-container { position: relative; height: 50vh; min-height: 400px; width: 100%; overflow: hidden; display: flex; align-items: center; justify-content: center; color: white; }
+        #bg-video { position: absolute; top: 50%; left: 50%; min-width: 100%; min-height: 100%; z-index: 1; transform: translate(-50%, -50%); object-fit: cover; }
+        .video-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.6); z-index: 2; }
+        .banner-content { position: relative; z-index: 3; text-align: center; }
+
+        /* Instructor Profiles */
+        .chef-img { width: 100%; border-radius: 15px; object-fit: cover; height: 260px; }
+        .course-progress-card { border: none; border-radius: 20px; transition: 0.3s; box-shadow: 0 10px 30px rgba(0,0,0,0.05); background: white; }
+        
+        /* AI Pulse Animation */
+        @keyframes pulse-pro { 0% { opacity: 1; } 50% { opacity: 0.4; } 100% { opacity: 1; } }
+        .spinner-grow-sm { animation: pulse-pro 2s infinite ease-in-out; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="home.html">
+                <i class="bi bi-rocket-takeoff-fill me-2"></i> PROSKILLS
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link px-3" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="member.html">Member</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="masterclasses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" data-bs-toggle="modal" data-bs-target="#contactModal">Contact</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-pro btn-sm" data-bs-toggle="modal" data-bs-target="#signInModal">Sign In</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="banner-container mb-5">
+        <video autoplay muted loop playsinline id="bg-video">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-cutting-vegetables-on-a-wooden-board-40443-large.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+        <div class="container banner-content">
+            <h1 class="display-4 fw-bold mb-2">Welcome to the <span class="text-pro">Pro Kitchen</span></h1>
+            <p class="lead">Refine your skills with global industry leaders.</p>
+        </div>
+    </header>
+
+    <main class="container mb-5">
+        <div class="row gy-4">
+            <div class="col-lg-8">
+                <h4 class="fw-bold mb-4">Meet Your Instructors</h4>
+                
+                <div class="card course-progress-card p-4 mb-4">
+                    <div class="row align-items-center">
+                        <div class="col-md-5 mb-3 mb-md-0">
+                            <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?auto=format&fit=crop&w=500" class="chef-img shadow-sm" alt="Chef Ghulam Khan">
+                        </div>
+                        <div class="col-md-7">
+                            <h3 class="fw-bold mb-1">Chef Ghulam Khan</h3>
+                            <p class="text-pro fw-bold mb-3">Executive Pastry Specialist</p>
+                            <p class="text-muted small">A visionary in the culinary arts with over 20 years of experience in Michelin-star kitchens. Expert in fusion desserts and large-scale kitchen logistics.</p>
+                            <div class="d-flex gap-2 mt-4">
+                                <a href="exprience.html" class="btn btn-pro btn-sm">View Chef Experience</a>
+                                <a href="leadbord.html" class="btn btn-outline-dark btn-sm">Chef Leaderboard</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card course-progress-card p-4 mb-4">
+                    <div class="row align-items-center">
+                        <div class="col-md-5 mb-3 mb-md-0">
+                            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=500" class="chef-img shadow-sm" alt="Chef Asma Imran">
+                        </div>
+                        <div class="col-md-7">
+                            <h3 class="fw-bold mb-1">Chef Imran</h3>
+                            <p class="text-pro fw-bold mb-3">Master of Continental Cuisine</p>
+                            <p class="text-muted small">Specialized in the science of spices and modern European plating. Chef Asma brings a refined touch to the ProSkills Academy masterclasses.</p>
+                            <div class="d-flex gap-2 mt-4">
+                                <a href="exprience.html" class="btn btn-pro btn-sm">View Chef Experience</a>
+                                <a href="leadbord.html" class="btn btn-outline-dark btn-sm">Chef Leaderboard</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm rounded-4 p-4 mb-4 bg-white">
+                    <h5 class="fw-bold mb-3 text-pro">Top Students</h5>
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-light rounded p-2 me-3 fw-bold">#1</div>
+                        <div>
+                            <p class="mb-0 small fw-bold">Zayn Malik</p>
+                            <small class="text-muted">Mastering Sauces</small>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-light rounded p-2 me-3 fw-bold">#2</div>
+                        <div>
+                            <p class="mb-0 small fw-bold">Fatima Ali</p>
+                            <small class="text-muted">Knife Skills</small>
+                        </div>
+                    </div>
+                    <hr>
+                    <a href="leadbord.html" class="btn btn-outline-dark w-100 btn-sm">View Full Leaderboard</a>
+                </div>
+
+                <div class="card border-0 shadow-sm rounded-4 p-4 bg-dark text-white overflow-hidden position-relative">
+                    <div class="position-absolute top-0 end-0 p-3 opacity-25">
+                        <i class="bi bi-cpu-fill h3 text-pro"></i>
+                    </div>
+                    <h6 class="fw-bold mb-2 d-flex align-items-center">
+                        <span class="spinner-grow spinner-grow-sm text-pro me-2" role="status" style="width: 10px; height: 10px;"></span>
+                        AI Mentor Support
+                    </h6>
+                    <p class="small opacity-75">Instant recipe adjustments and kitchen troubleshooting powered by ProAI.</p>
+                    <button class="btn btn-pro btn-sm w-100 mt-2 shadow-sm" data-bs-toggle="modal" data-bs-target="#aiChatModal">
+                        <i class="bi bi-robot me-2"></i>Ask ProAI Assistant
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="card border-0 shadow-lg rounded-4 overflow-hidden text-center p-5" style="background: #ff5c35; color: white;">
+                    <div class="py-3">
+                        <h2 class="fw-bold mb-3">Ready to Join Our Global Community?</h2>
+                        <p class="lead mb-4 opacity-75">Connect with Chef Ghulam, Chef Asma, and thousands of peers worldwide.</p>
+                        <button class="btn btn-light btn-lg text-pro fw-bold px-5 rounded-pill shadow" data-bs-toggle="modal" data-bs-target="#joinCommunityModal">
+                            Click Here to Join Our Community
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="pt-5 pb-4 mt-5">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4 text-center text-lg-start">
+                    <h4 class="fw-bold text-white mb-3"><i class="bi bi-rocket-takeoff-fill text-pro me-2"></i>PROSKILLS</h4>
+                    <p class="small text-secondary">Empowering professional chefs with the skills for the modern kitchen. Join our global community.</p>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <h5 class="text-white fw-bold mb-4">Connect With Us</h5>
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="#" class="btn btn-outline-light rounded-circle social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="btn btn-outline-light rounded-circle social-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-light rounded-circle social-icon"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="btn btn-outline-light rounded-circle social-icon"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-white fw-bold mb-3 text-center text-lg-start">Quick Search</h5>
+                    <form class="footer-search d-flex mb-3">
+                        <input type="text" class="form-control" placeholder="Search courses...">
+                        <button class="btn btn-pro" type="button"><i class="bi bi-search"></i></button>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary opacity-25">
+            <div class="text-center">
+                <p class="small text-secondary mb-0">&copy; 2026 ProSkills Academy. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="aiChatModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg rounded-4">
+                <div class="modal-header bg-dark text-white border-0 py-3 rounded-top-4">
+                    <h6 class="modal-title fw-bold"><i class="bi bi-robot text-pro me-2"></i>ProAI Assistant</h6>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body bg-light p-4" style="height: 300px;">
+                    <div class="bg-white p-3 rounded-4 shadow-sm mb-3 small" style="max-width: 85%;">
+                        Hello Chef! How can I help you in the kitchen today?
+                    </div>
+                </div>
+                <div class="modal-footer border-0 p-3 bg-white rounded-bottom-4">
+                    <div class="input-group">
+                        <input type="text" class="form-control border-0 bg-light" placeholder="Ask anything...">
+                        <button class="btn btn-pro"><i class="bi bi-send-fill"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="joinCommunityModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg rounded-4 p-4 text-center">
+                <h3 class="fw-bold mb-3">Join the Club</h3>
+                <form>
+                    <input type="email" class="form-control mb-3" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-pro w-100">Get Invitation</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wilson-Anas | Home</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --brand-red: #ff0000;
+            --dark-bg: #111111;
+        }
+
+        body { font-family: 'Arial', sans-serif; overflow-x: hidden; }
+
+        /* --- NAVBAR STYLING --- */
+        .navbar {
+            background: #ffffff !important;
+            padding: 15px 0;
+            transition: all 0.3s ease;
+        }
+
+        .navbar-brand img {
+            height: 70px;
+            transition: transform 0.3s ease;
+        }
+
+        .nav-link {
+            color: #111 !important;
+            font-size: 15px;
+            font-weight: 700;
+            margin: 0 12px;
+            position: relative;
+            text-transform: uppercase;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--brand-red);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+        .nav-link:hover { color: var(--brand-red) !important; }
+
+        /* --- CARD & CONTENT STYLING --- */
+        .beauty-card {
+            border: none;
+            background: #ffffff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            height: 100%;
+        }
+
+        .beauty-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+        }
+
+        .img-box { overflow: hidden; height: 280px; background: #f4f4f4; }
+        .img-box img { width: 100%; height: 100%; object-fit: cover; transition: 0.6s; }
+        .beauty-card:hover img { transform: scale(1.1); }
+
+        .section-head { 
+            font-weight: 800; 
+            text-transform: uppercase; 
+            margin-bottom: 40px; 
+            border-left: 6px solid var(--brand-red); 
+            padding-left: 15px; 
+        }
+
+        .stars { color: #ffc107; font-size: 0.9rem; margin: 8px 0; }
+
+        /* --- NOTIFICATION TOAST --- */
+        #thank-you-msg {
+            display: none;
+            position: fixed;
+            top: 100px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #28a745;
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            z-index: 10000;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+            font-weight: bold;
+        }
+
+        /* --- FOOTER --- */
+        .main-footer { background-color: var(--dark-bg); color: white; padding-top: 40px; }
+        .footer-red-title { color: var(--brand-red) !important; font-weight: bold; text-transform: uppercase; }
+        .footer-links a { color: white; text-decoration: none; transition: 0.3s; display: block; margin-bottom: 8px; }
+        .footer-links a:hover { color: var(--brand-red); padding-left: 5px; }
+        
+        .social-icons a { color: white; margin-right: 15px; font-size: 20px; transition: 0.3s; }
+        .social-icons a:hover { color: var(--brand-red); }
+
+        /* Modal Customization */
+        .modal-content { border-radius: 20px; border: none; overflow: hidden; }
+        .modal-header { background: #f8f9fa; border-bottom: 2px solid #eee; }
+    </style>
+</head>
+
+<body class="bg-light">
+
+    <div id="thank-you-msg">
+        <i class="fas fa-check-circle"></i> Action Successful!
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="image/logo.png" alt="Wilson-Anas">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto fw-bold">
+                    <li class="nav-item"><a class="nav-link active" href="#">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">ABOUT</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="shopDrop" data-bs-toggle="dropdown">SHOP</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Men's Wear</a></li>
+                            <li><a class="dropdown-item" href="#">Women's Wear</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#">GALLERY</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">SHOES</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">BRAND</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#contactModal">CONTACT</a>
+                    </li>
+                </ul>
+                <div class="ms-lg-4 d-flex align-items-center">
+                    <a href="#" class="text-dark me-3"><i class="fas fa-search"></i></a>
+                    <a href="#" class="text-dark"><i class="fas fa-shopping-bag"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="index banner.png" class="d-block w-100" alt="Banner" style="height: 500px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                    <a href="#" class="btn btn-light fw-bold mx-2">Shop For Women</a>
+                    <a href="#" class="btn btn-danger fw-bold mx-2">Shop For Men</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-5">
+        <h2 class="section-head">Shop By Category</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="beauty-card">
+                    <div class="img-box"><img src="image/women-cat.webp" alt="Women"></div>
+                    <div class="card-body text-center"><h5>Women</h5></div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="beauty-card">
+                    <div class="img-box"><img src="image/men-cat.webp" alt="Men"></div>
+                    <div class="card-body text-center"><h5>Men</h5></div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="beauty-card">
+                    <div class="img-box"><img src="image/acc-cat.webp" alt="Accessories"></div>
+                    <div class="card-body text-center"><h5>Accessories</h5></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-5 mb-5">
+        <h2 class="section-head">Women's Featured</h2>
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="beauty-card">
+                    <div class="img-box"><img src="tennis-dress.png" alt="Product"></div>
+                    <div class="card-body text-center">
+                        <p class="mb-1 fw-bold">Tennis Dress</p>
+                        <div class="stars mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <button onclick="showToast('Item added to cart!')" class="btn btn-dark btn-sm rounded-pill px-3">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            </div>
+    </div>
+
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold text-dark">CONTACT US</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">NAME</label>
+                            <input type="text" class="form-control rounded-pill px-3" required placeholder="Enter your name">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">EMAIL</label>
+                            <input type="email" class="form-control rounded-pill px-3" required placeholder="email@example.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">MESSAGE</label>
+                            <textarea class="form-control rounded-3" rows="3" required placeholder="How can we help?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-danger w-100 rounded-pill fw-bold py-2 shadow-sm">SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="footer-red-title">Wilson-Anas</h5>
+                    <p>High quality products for your sports needs. Wear the best, be the best.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 footer-links">
+                    <h5 class="footer-red-title">Quick Links</h5>
+                    <a href="#">About Us</a>
+                    <a href="#">Shoes Collection</a>
+                    <a href="#">Men Section</a>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="footer-red-title">Contact Us</h5>
+                    <p><i class="fas fa-map-marker-alt text-danger me-2"></i> Faisal Cantonment, Karachi</p>
+                    <p><i class="fas fa-phone text-danger me-2"></i> +92 01 234 567 88</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center p-3 mt-4" style="background: rgba(0,0,0,0.3);">
+            © 2024 Wilson-Anas Sports
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Professional Toast Function
+        function showToast(message) {
+            const msg = document.getElementById("thank-you-msg");
+            msg.innerHTML = `<i class="fas fa-check-circle"></i> ${message}`;
+            msg.style.display = "block";
+            setTimeout(() => { msg.style.display = "none"; }, 3000);
+        }
+
+        // Contact Form Handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Hide the Modal
+            const modalElement = document.getElementById('contactModal');
+            const modalInstance = bootstrap.Modal.getInstance(modalElement);
+            modalInstance.hide();
+            
+            // Show Success Notification
+            showToast("Message sent successfully!");
+            
+            // Clear Form
+            this.reset();
+        });
+    </script>
+</body>
+</html>

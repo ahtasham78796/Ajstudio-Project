@@ -1,0 +1,231 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProSkills Academy | Professional Culinary Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f4f4f4; overflow-x: hidden; }
+        
+        /* Global Brand Colors */
+        .text-pro { color: #ff5c35 !important; }
+        .bg-pro { background-color: #ff5c35 !important; }
+        .navbar-brand { font-weight: 800; color: #ff5c35 !important; letter-spacing: -1px; }
+        .nav-link { font-weight: 500; color: #2d3e50 !important; cursor: pointer; }
+        
+        /* Buttons */
+        .btn-pro { background-color: #ff5c35; color: white; border: none; font-weight: 600; padding: 10px 25px; border-radius: 8px; transition: 0.3s; text-decoration: none; display: inline-block; }
+        .btn-pro:hover { background-color: #e64a26; color: white; transform: translateY(-2px); }
+        .btn-pro-outline { background: transparent; border: 2px solid #ff5c35; color: white; font-weight: 600; padding: 10px 25px; border-radius: 8px; transition: 0.3s; text-decoration: none; display: inline-block; }
+        .btn-pro-outline:hover { background: #ff5c35; color: white; }
+
+        /* Video Banner */
+        .banner-container { position: relative; height: 75vh; min-height: 550px; width: 100%; overflow: hidden; display: flex; align-items: center; justify-content: center; color: white; }
+        #bg-video { position: absolute; top: 50%; left: 50%; min-width: 100%; min-height: 100%; z-index: 1; transform: translate(-50%, -50%); object-fit: cover; }
+        .video-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.6); z-index: 2; }
+        .banner-content { position: relative; z-index: 3; text-align: center; }
+
+        /* Main Content Styling */
+        .feature-icon { font-size: 2.5rem; color: #ff5c35; margin-bottom: 1rem; }
+        .course-card-horizontal { border: none; border-radius: 20px; overflow: hidden; background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.05); transition: 0.3s; }
+        .course-card-horizontal:hover { transform: translateY(-5px); box-shadow: 0 15px 35px rgba(0,0,0,0.1); }
+        .badge-pro { background-color: #fff0ec; color: #ff5c35; font-weight: 700; padding: 5px 12px; border-radius: 6px; }
+
+        /* Footer */
+        footer { background-color: #111; color: #ccc; }
+        .social-icon { transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.1); color: white; text-decoration: none; width: 45px; height: 45px; border-radius: 50%; }
+        .social-icon:hover { background-color: #ff5c35 !important; border-color: #ff5c35 !important; transform: translateY(-5px); }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="home.html">
+                <i class="bi bi-rocket-takeoff-fill me-2"></i> PROSKILLS
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link px-3" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="member.html">Member</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" data-bs-toggle="modal" data-bs-target="#contactModal">Contact</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-pro btn-sm" data-bs-toggle="modal" data-bs-target="#signInModal">Sign In</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="banner-container">
+        <video autoplay muted loop playsinline id="bg-video">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-cutting-vegetables-on-a-wooden-board-40443-large.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+        <div class="container banner-content">
+            <h1 class="display-3 fw-bold mb-3">Elevate Your <span class="text-pro">Culinary Career</span></h1>
+            <p class="lead mb-5">Master professional techniques with ProSkills Academy experts.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="member.html" class="btn btn-pro btn-lg"><i class="bi bi-person-badge me-1"></i> Member Hub</a>
+                <a href="courses.html" class="btn btn-pro-outline btn-lg"><i class="bi bi-play-circle me-1"></i> View Courses</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container py-5" id="courses">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold display-5">Master-Led <span class="text-pro">Curriculum</span></h2>
+            <p class="text-muted mx-auto" style="max-width: 600px;">Our courses are designed by industry veterans to take you from a home cook to a professional-grade executive chef.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1551462147-ff29053bfc14?auto=format&fit=crop&w=800" class="card-img-top" style="height: 280px; object-fit: cover;" alt="Pastry Arts">
+                        <div class="position-absolute top-0 end-0 m-3">
+                            <span class="badge bg-pro px-3 py-2">Masterclass</span>
+                        </div>
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1583394293214-28dea15ee548?auto=format&fit=crop&w=100" class="rounded-circle border border-2 border-pro me-2" style="width: 45px; height: 45px; object-fit: cover;" alt="Chef Ghulam">
+                            <div>
+                                <h6 class="mb-0 fw-bold">Chef Ghulam Khan</h6>
+                                <small class="text-muted">Executive Pastry Chef</small>
+                            </div>
+                        </div>
+                        <h4 class="fw-bold mb-3">Artisanal Patisserie & Dessert Architecture</h4>
+                        <p class="text-muted mb-4">A deep dive into the world of high-end baking. Chef Ghulam teaches you the chemistry of sourdough, the precision of chocolate tempering, and the secrets of creating 5-star hotel-style dessert displays from scratch.</p>
+                        <ul class="list-unstyled mb-4 small text-secondary">
+                            <li><i class="bi bi-check2-circle text-pro me-2"></i>Advanced Sugar Work & Decoration</li>
+                            <li><i class="bi bi-check2-circle text-pro me-2"></i>High-Volume Kitchen Management</li>
+                        </ul>
+                        <div class="d-flex justify-content-between align-items-center border-top pt-3">
+                            <span class="fw-bold text-pro">$199.00</span>
+                            <a href="#" class="btn btn-pro btn-sm">Join Masterclass</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800" class="card-img-top" style="height: 280px; object-fit: cover;" alt="Continental Cuisine">
+                        <div class="position-absolute top-0 end-0 m-3">
+                            <span class="badge bg-pro px-3 py-2">Certification</span>
+                        </div>
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1595273670150-db0a3e39243e?auto=format&fit=crop&w=100" class="rounded-circle border border-2 border-pro me-2" style="width: 45px; height: 45px; object-fit: cover;" alt="Chef Asma">
+                            <div>
+                                <h6 class="mb-0 fw-bold">Chef Asma Imran</h6>
+                                <small class="text-muted">Continental Specialist</small>
+                            </div>
+                        </div>
+                        <h4 class="fw-bold mb-3">Continental Cuisine: The Art of Modern Plating</h4>
+                        <p class="text-muted mb-4">Master the "Five Mother Sauces" and elevate your dishes using modern European techniques. Chef Asma Imran provides step-by-step guidance on flavor profiling, herb infusion, and high-end restaurant plating aesthetics.</p>
+                        <ul class="list-unstyled mb-4 small text-secondary">
+                            <li><i class="bi bi-check2-circle text-pro me-2"></i>Michelin-Star Plating Techniques</li>
+                            <li><i class="bi bi-check2-circle text-pro me-2"></i>Gourmet Seafood & Poultry Mastery</li>
+                        </ul>
+                        <div class="d-flex justify-content-between align-items-center border-top pt-3">
+                            <span class="fw-bold text-pro">$175.00</span>
+                            <a href="#" class="btn btn-pro btn-sm">Enroll Today</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 mt-5">
+                <div class="bg-dark text-white rounded-4 p-5 text-center shadow-lg">
+                    <h2 class="fw-bold mb-3">Not Sure Where to Start?</h2>
+                    <p class="opacity-75 mb-4">Join our private Discord community to chat directly with Chef Ghulam, Chef Asma, and 5,000+ other professionals.</p>
+                    <a href="#" class="btn btn-pro btn-lg px-5">Join our community click here</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="pt-5 pb-4">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4 text-center text-lg-start">
+                    <h4 class="fw-bold text-white mb-3"><i class="bi bi-rocket-takeoff-fill text-pro me-2"></i>PROSKILLS</h4>
+                    <p class="small text-secondary">Empowering professional chefs with the skills for the modern kitchen. Join our global community.</p>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <h5 class="text-white fw-bold mb-4">Connect With Us</h5>
+                    <div class="d-flex justify-content-center gap-3">
+                         <a href="https://www.facebook.com/" class="btn btn-outline-light rounded-circle social-icon" style="width: 45px; height: 45px;"><i class="bi bi-facebook"></i></a>
+                        <a href="https://www.instagram.com/" class="btn btn-outline-light rounded-circle social-icon" style="width: 45px; height: 45px;"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.youtube.com/" class="btn btn-outline-light rounded-circle social-icon" style="width: 45px; height: 45px;"><i class="bi bi-youtube"></i></a>
+                        <a href="https://www.linkedin.com/" class="btn btn-outline-light rounded-circle social-icon" style="width: 45px; height: 45px;"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-white fw-bold mb-3 text-center text-lg-start">Join the Academy</h5>
+                    <form class="d-flex mb-3">
+                        <input type="text" class="form-control border-0 rounded-start" placeholder="Search courses...">
+                        <button class="btn btn-pro rounded-0 rounded-end" type="button"><i class="bi bi-search"></i></button>
+                    </form>
+                    <button class="btn btn-pro w-100 shadow-sm" data-bs-toggle="modal" data-bs-target="#signInModal">Get Started Now</button>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary opacity-25">
+            <div class="text-center">
+                <p class="small text-secondary mb-0">&copy; 2026 ProSkills Academy. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="signInModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0 pb-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4 text-center">
+                    <h3 class="fw-bold mb-4">Chef Login</h3>
+                    <form>
+                        <div class="mb-3 text-start">
+                            <label class="form-label small fw-bold">Email</label>
+                            <input type="email" class="form-control" placeholder="chef@proskills.com">
+                        </div>
+                        <div class="mb-3 text-start">
+                            <label class="form-label small fw-bold">Password</label>
+                            <input type="password" class="form-control" placeholder="••••••••">
+                        </div>
+                        <button type="submit" class="btn btn-pro w-100">Enter Dashboard</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="contactModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header"><h5 class="fw-bold">Contact Mentor</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+                <div class="modal-body p-4">
+                    <form>
+                        <div class="mb-3"><label class="form-label small fw-bold">Message</label><textarea class="form-control" rows="4" placeholder="How can we help your career?"></textarea></div>
+                        <button type="submit" class="btn btn-pro w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

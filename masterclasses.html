@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masterclasses | ProSkills Academy</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8f9fa; }
+        
+        /* Consistent Brand Colors */
+        .text-pro { color: #ff5c35 !important; }
+        .bg-pro { background-color: #ff5c35 !important; }
+        .btn-pro { background-color: #ff5c35; color: white; border: none; font-weight: 600; padding: 12px 30px; border-radius: 8px; transition: 0.3s; }
+        .btn-pro:hover { background-color: #e64a26; color: white; transform: translateY(-2px); }
+
+        /* Navbar & Footer Styles (Kept identical) */
+        .navbar-brand { font-weight: 800; color: #ff5c35 !important; letter-spacing: -1px; }
+        .nav-link { font-weight: 500; color: #2d3e50 !important; cursor: pointer; }
+        footer { background-color: #111; color: #ccc; }
+        .social-icon { transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; border-color: rgba(255,255,255,0.1); }
+        .social-icon:hover { background-color: #ff5c35 !important; transform: translateY(-5px); color: white !important; }
+
+        /* Masterclass Specific Styles */
+        .class-header { background: #111; padding: 80px 0; color: white; border-bottom: 5px solid #ff5c35; }
+        
+        .class-card { background: white; border: none; border-radius: 20px; overflow: hidden; transition: 0.4s; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .class-card:hover { transform: translateY(-10px); }
+        
+        .curriculum-list { font-size: 0.9rem; list-style: none; padding-left: 0; }
+        .curriculum-list li { margin-bottom: 10px; display: flex; align-items: start; }
+        .curriculum-list li i { color: #ff5c35; margin-right: 10px; margin-top: 3px; }
+
+        .price-tag { font-size: 1.5rem; font-weight: 800; color: #2d3e50; }
+        .filter-btn { border-radius: 50px; padding: 8px 25px; font-weight: 600; border: 1px solid #ddd; background: white; transition: 0.3s; }
+        .filter-btn.active, .filter-btn:hover { background: #ff5c35; color: white; border-color: #ff5c35; }
+
+        .video-preview-overlay { position: relative; cursor: pointer; }
+        .video-preview-overlay::after { content: "\F501"; font-family: "bootstrap-icons"; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; font-size: 3rem; opacity: 0.8; transition: 0.3s; }
+        .video-preview-overlay:hover::after { opacity: 1; transform: translate(-50%, -50%) scale(1.1); }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="home.html">
+                <i class="bi bi-rocket-takeoff-fill me-2"></i> PROSKILLS
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link px-3" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="member.html">Member</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" data-bs-toggle="modal" data-bs-target="#contactModal">Contact</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-pro btn-sm" data-bs-toggle="modal" data-bs-target="#signInModal">Sign In</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="class-header text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">Professional <span class="text-pro">Masterclasses</span></h1>
+            <p class="lead opacity-75 mx-auto" style="max-width: 700px;">Advanced culinary education for ambitious chefs. Learn the secrets of the world's top kitchens.</p>
+        </div>
+    </header>
+
+    <main class="container py-5">
+        <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+            <button class="filter-btn active">All Classes</button>
+            <button class="filter-btn">Continental</button>
+            <button class="filter-btn">Pastry Arts</button>
+            <button class="filter-btn">Kitchen Management</button>
+            <button class="filter-btn">Molecular Gastronomy</button>
+        </div>
+
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <div class="card class-card h-100">
+                    <div class="video-preview-overlay">
+                        <img src="https://images.unsplash.com/photo-1551462147-3ed0a75225d3?auto=format&fit=crop&w=800" class="card-img-top" alt="Continental">
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <h3 class="fw-bold mb-1">Continental Plating Mastery</h3>
+                                <p class="text-pro fw-bold small mb-0">Instructor: Chef Asma Imran</p>
+                            </div>
+                            <span class="badge bg-pro">12 Modules</span>
+                        </div>
+                        <p class="text-muted small mb-4">Master the aesthetics of modern European cuisine, including foam techniques, herb oils, and complex protein presentation.</p>
+                        
+                        <h6 class="fw-bold mb-3">Curriculum Highlights:</h6>
+                        <ul class="curriculum-list mb-4">
+                            <li><i class="bi bi-play-circle-fill"></i> The Geometry of the Plate</li>
+                            <li><i class="bi bi-play-circle-fill"></i> Working with Micro-greens & Edible Flowers</li>
+                            <li><i class="bi bi-play-circle-fill"></i> Creating Modern Sauce Swirls & Dots</li>
+                            <li><i class="bi bi-play-circle-fill"></i> Professional Food Photography for Chefs</li>
+                        </ul>
+
+                        <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-auto">
+                            <span class="price-tag">$175.00</span>
+                            <a href="#" class="btn btn-pro">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="card class-card h-100">
+                    <div class="video-preview-overlay">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800" class="card-img-top" alt="Pastry">
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <h3 class="fw-bold mb-1">Advanced Sourdough Lab</h3>
+                                <p class="text-pro fw-bold small mb-0">Instructor: Chef Ghulam Khan</p>
+                            </div>
+                            <span class="badge bg-pro">15 Modules</span>
+                        </div>
+                        <p class="text-muted small mb-4">A scientific approach to bread making. Learn hydration control, wild yeast cultivation, and commercial baking schedules.</p>
+                        
+                        <h6 class="fw-bold mb-3">Curriculum Highlights:</h6>
+                        <ul class="curriculum-list mb-4">
+                            <li><i class="bi bi-play-circle-fill"></i> Cultivating a 100-Year Starter</li>
+                            <li><i class="bi bi-play-circle-fill"></i> The Chemistry of Long Fermentation</li>
+                            <li><i class="bi bi-play-circle-fill"></i> Scoring Art & Crust Texture Control</li>
+                            <li><i class="bi bi-play-circle-fill"></i> Bakery Scaling & Cost Management</li>
+                        </ul>
+
+                        <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-auto">
+                            <span class="price-tag">$199.00</span>
+                            <a href="#" class="btn btn-pro">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-5 p-5 bg-dark text-white rounded-4 shadow-lg text-center position-relative overflow-hidden">
+            <h2 class="fw-bold mb-3">Looking for 1-on-1 Mentorship?</h2>
+            <p class="opacity-75 mb-4">Get direct video calls and kitchen audits with Chef Ghulam or Chef Asma for personalized growth.</p>
+            <a href="#" class="btn btn-outline-light btn-lg px-5">Apply for VIP Mentorship</a>
+            <div class="position-absolute top-0 start-0 w-100 h-100 opacity-25" style="background: radial-gradient(circle, #ff5c35 0%, transparent 70%);"></div>
+        </div>
+    </main>
+
+    <footer class="pt-5 pb-4 mt-5">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4 text-center text-lg-start">
+                    <h4 class="fw-bold text-white mb-3"><i class="bi bi-rocket-takeoff-fill text-pro me-2"></i>PROSKILLS</h4>
+                    <p class="small text-secondary">Empowering professional chefs with the skills for the modern kitchen. Join our global community.</p>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <h5 class="text-white fw-bold mb-4">Connect With Us</h5>
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="https://www.facebook.com/" class="btn btn-outline-light rounded-circle social-icon" style="width: 45px; height: 45px;"><i class="bi bi-facebook"></i></a>
+                        <a href="https://www.instagram.com/" class="btn btn-outline-light rounded-circle social-icon" style="width: 45px; height: 45px;"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.youtube.com/" class="btn btn-outline-light rounded-circle social-icon" style="width: 45px; height: 45px;"><i class="bi bi-youtube"></i></a>
+                        <a href="https://www.linkedin.com/" class="btn btn-outline-light rounded-circle social-icon" style="width: 45px; height: 45px;"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-white fw-bold mb-3 text-center text-lg-start">Quick Search</h5>
+                    <form class="footer-search d-flex mb-3">
+                        <input type="text" class="form-control" placeholder="Search courses...">
+                        <button class="btn btn-pro" type="button"><i class="bi bi-search"></i></button>
+                    </form>
+                    <button class="btn btn-pro w-100 shadow-sm" data-bs-toggle="modal" data-bs-target="#signInModal">Sign Up Now</button>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary opacity-25">
+            <div class="text-center">
+                <p class="small text-secondary mb-0">&copy; 2026 ProSkills Academy. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="signInModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0 pb-0"><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+                <div class="modal-body p-4 text-center">
+                    <h3 class="fw-bold mb-4">Member Login</h3>
+                    <form>
+                        <div class="mb-3 text-start"><label class="form-label small fw-bold">Email</label><input type="email" class="form-control"></div>
+                        <div class="mb-3 text-start"><label class="form-label small fw-bold">Password</label><input type="password" class="form-control"></div>
+                        <button type="submit" class="btn btn-pro w-100">Sign In</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

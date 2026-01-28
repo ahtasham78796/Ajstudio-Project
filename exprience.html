@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chef Experience | ProSkills Academy</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #ffffff; color: #333; overflow-x: hidden; }
+        
+        /* Brand Colors */
+        .text-pro { color: #ff5c35 !important; }
+        .bg-pro { background-color: #ff5c35 !important; }
+        .btn-pro { background-color: #ff5c35; color: white; border: none; font-weight: 600; padding: 12px 30px; border-radius: 8px; transition: 0.3s; }
+        .btn-pro:hover { background-color: #e64a26; color: white; transform: translateY(-2px); }
+
+        /* Navbar & Footer (Original) */
+        .navbar-brand { font-weight: 800; color: #ff5c35 !important; letter-spacing: -1px; }
+        .nav-link { font-weight: 500; color: #2d3e50 !important; cursor: pointer; }
+        footer { background-color: #111; color: #ccc; }
+        .social-icon { transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; border-color: rgba(255,255,255,0.1); }
+        .social-icon:hover { background-color: #ff5c35 !important; transform: translateY(-5px); color: white !important; }
+
+        /* Chef Experience Specifics */
+        .experience-header { background: #111; color: white; padding: 120px 0 80px; text-align: center; border-bottom: 8px solid #ff5c35; }
+        
+        .chef-profile-card { border-radius: 30px; overflow: hidden; background: #fff; box-shadow: 0 20px 50px rgba(0,0,0,0.08); transition: 0.4s; }
+        
+        .chef-image-container { position: relative; height: 500px; overflow: hidden; }
+        .chef-image-container img { width: 100%; height: 100%; object-fit: cover; transition: 0.6s; }
+        .chef-profile-card:hover .chef-image-container img { transform: scale(1.05); }
+
+        .career-timeline { position: relative; padding-left: 2rem; border-left: 2px dashed #ff5c35; }
+        .timeline-marker { position: absolute; left: -11px; top: 0; width: 20px; height: 20px; background: #ff5c35; border-radius: 50%; border: 4px solid #fff; }
+
+        .skill-tag { background: #fff0ec; color: #ff5c35; font-weight: 700; font-size: 0.75rem; text-uppercase; padding: 6px 16px; border-radius: 50px; display: inline-block; margin: 4px; }
+        
+        .signature-dish-box { border-radius: 15px; background: #f8f9fa; padding: 15px; border-left: 4px solid #ff5c35; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="home.html">
+                <i class="bi bi-rocket-takeoff-fill me-2"></i> PROSKILLS
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link px-3" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="member.html">Member</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="masterclasses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" data-bs-toggle="modal" data-bs-target="#contactModal">Contact</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-pro btn-sm" data-bs-toggle="modal" data-bs-target="#signInModal">Sign In</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="experience-header">
+        <div class="container">
+            <h1 class="display-3 fw-bold">The <span class="text-pro">Master's</span> Journey</h1>
+            <p class="lead opacity-75 mx-auto" style="max-width: 750px;">Meet the industry icons who have spent decades perfecting the art of flavor, precision, and kitchen leadership.</p>
+        </div>
+    </header>
+
+    <main class="container py-5 mt-5">
+        
+        <div class="row g-5 align-items-stretch mb-5 pb-5">
+            <div class="col-lg-6">
+                <div class="chef-profile-card h-100">
+                    <div class="chef-image-container">
+                        <img src="https://images.unsplash.com/photo-1583394293214-28dea15ee548?auto=format&fit=crop&w=800" alt="Chef Asma Imran">
+                        <div class="position-absolute bottom-0 start-0 w-100 p-4 bg-gradient-dark text-white" style="background: linear-gradient(transparent, rgba(0,0,0,0.8));">
+                            <h2 class="fw-bold mb-0">Chef Asma Imran</h2>
+                            <p class="mb-0 text-pro fw-bold">Continental Executive Specialist</p>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <div class="mb-4">
+                            <span class="skill-tag">Michelin Techniques</span>
+                            <span class="skill-tag">Modern Plating</span>
+                            <span class="skill-tag">Flavor Profiling</span>
+                        </div>
+                        <p class="text-muted">With over 18 years in professional kitchens, Chef Asma has led culinary teams across three continents. She specializes in European fine dining and the complex science of protein preparation.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="ps-lg-4 d-flex flex-column h-100 justify-content-center">
+                    <h3 class="fw-bold mb-4">Professional <span class="text-pro">Career</span></h3>
+                    <div class="career-timeline mb-5">
+                        <div class="timeline-item position-relative mb-4">
+                            <div class="timeline-marker"></div>
+                            <h6 class="fw-bold mb-1">Executive Chef | Grand Hyatt Regency</h6>
+                            <small class="text-muted d-block mb-2">2019 – Present</small>
+                            <p class="small text-secondary">Overseeing a signature 5-star menu and mentoring over 40 junior chefs.</p>
+                        </div>
+                        <div class="timeline-item position-relative mb-4">
+                            <div class="timeline-marker"></div>
+                            <h6 class="fw-bold mb-1">Culinary Director | Mediterranean Blue</h6>
+                            <small class="text-muted d-block mb-2">2014 – 2019</small>
+                            <p class="small text-secondary">Pioneered a farm-to-table initiative that received 'Best New Concept' honors.</p>
+                        </div>
+                    </div>
+                    <div class="signature-dish-box">
+                        <h6 class="fw-bold text-pro"><i class="bi bi-star-fill me-2"></i>Signature Mastery</h6>
+                        <p class="small mb-0 text-muted fst-italic">"Precision is the only ingredient you cannot buy." — Chef Asma</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-5 align-items-stretch flex-lg-row-reverse py-5">
+            <div class="col-lg-6">
+                <div class="chef-profile-card h-100">
+                    <div class="chef-image-container">
+                        <img src="https://images.unsplash.com/photo-1595273670150-db0a3e39243e?auto=format&fit=crop&w=800" alt="Chef Ghulam Khan">
+                        <div class="position-absolute bottom-0 start-0 w-100 p-4 bg-gradient-dark text-white" style="background: linear-gradient(transparent, rgba(0,0,0,0.8));">
+                            <h2 class="fw-bold mb-0">Chef Ghulam Khan</h2>
+                            <p class="mb-0 text-pro fw-bold">Master Pastry Architect</p>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <div class="mb-4">
+                            <span class="skill-tag">Boulangerie</span>
+                            <span class="skill-tag">Sugar Artistry</span>
+                            <span class="skill-tag">Sourdough Science</span>
+                        </div>
+                        <p class="text-muted">A veteran of the pastry world for 22 years. Chef Ghulam is renowned for his technical approach to fermentation and his award-winning structural chocolate sculptures.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="pe-lg-4 d-flex flex-column h-100 justify-content-center">
+                    <h3 class="fw-bold mb-4">Professional <span class="text-pro">Career</span></h3>
+                    <div class="career-timeline mb-5">
+                        <div class="timeline-item position-relative mb-4">
+                            <div class="timeline-marker"></div>
+                            <h6 class="fw-bold mb-1">Executive Pastry Lead | Ritz-Carlton Dubai</h6>
+                            <small class="text-muted d-block mb-2">2016 – Present</small>
+                            <p class="small text-secondary">Managing high-volume patisserie and luxury wedding banquet designs.</p>
+                        </div>
+                        <div class="timeline-item position-relative mb-4">
+                            <div class="timeline-marker"></div>
+                            <h6 class="fw-bold mb-1">Master Baker | Parisian Artisanal Lab</h6>
+                            <small class="text-muted d-block mb-2">2010 – 2016</small>
+                            <p class="small text-secondary">Specialized in wild yeast cultivation and high-hydration dough development.</p>
+                        </div>
+                    </div>
+                    <div class="signature-dish-box">
+                        <h6 class="fw-bold text-pro"><i class="bi bi-star-fill me-2"></i>Signature Mastery</h6>
+                        <p class="small mb-0 text-muted fst-italic">"Baking is a science that tastes like magic." — Chef Ghulam</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="pt-5 pb-4 mt-5">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4 text-center text-lg-start">
+                    <h4 class="fw-bold text-white mb-3"><i class="bi bi-rocket-takeoff-fill text-pro me-2"></i>PROSKILLS</h4>
+                    <p class="small text-secondary">Empowering professional chefs with the skills for the modern kitchen. Join our global community.</p>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <h5 class="text-white fw-bold mb-4">Connect With Us</h5>
+                    <div class="d-flex justify-content-center gap-3">
+                         <a href="https://www.facebook.com/" class="btn btn-outline-light rounded-circle social-icon" style="width: 45px; height: 45px;"><i class="bi bi-facebook"></i></a>
+                        <a href="https://www.instagram.com/" class="btn btn-outline-light rounded-circle social-icon" style="width: 45px; height: 45px;"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.youtube.com/" class="btn btn-outline-light rounded-circle social-icon" style="width: 45px; height: 45px;"><i class="bi bi-youtube"></i></a>
+                        <a href="https://www.linkedin.com/" class="btn btn-outline-light rounded-circle social-icon" style="width: 45px; height: 45px;"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-white fw-bold mb-3 text-center text-lg-start">Quick Search</h5>
+                    <form class="footer-search d-flex mb-3">
+                        <input type="text" class="form-control" placeholder="Search courses...">
+                        <button class="btn btn-pro" type="button"><i class="bi bi-search"></i></button>
+                    </form>
+                    <button class="btn btn-pro w-100 shadow-sm" data-bs-toggle="modal" data-bs-target="#signInModal">Sign Up Now</button>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary opacity-25">
+            <div class="text-center">
+                <p class="small text-secondary mb-0">&copy; 2026 ProSkills Academy. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
